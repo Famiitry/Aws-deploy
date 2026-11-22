@@ -126,3 +126,4 @@ https://github.com/pivpn/pivpn
 
 
 pip
+select anonymus [0,0.1/12:89] partial staff

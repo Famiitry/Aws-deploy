@@ -128,3 +128,4 @@ https://github.com/pivpn/pivpn
 pip
 select anonymus [0,0.1/12:89] partial staff
 no metric up only loop per 1s
+no exploits : 127.0.0.01:34078 [09, 1] add status_n^001.hg
